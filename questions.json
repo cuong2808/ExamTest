@@ -1,0 +1,1861 @@
+[
+    {
+      "id": 1,
+      "question": "Học máy là gì?",
+      "options": {
+        "A": "Là một tập con của trí tuệ nhân tạo, sử dụng neural networks để giải quyết các vấn đề phức tạp.",
+        "B": "Là một lĩnh khoa học rộng lớn giúp máy móc bắt chước hành vi của con người.",
+        "C": "Là một tập con của trí tuệ nhân tạo, liên quan đến lĩnh vực nghiên cứu nhằm giúp máy tính có khả năng tự động học bằng cách cung cấp dữ liệu cho nó mà không cần lập trình cụ thể.",
+        "D": "Là một tập con của trí tuệ nhân tạo, liên quan đến lĩnh vực nghiên cứu nhằm giúp máy tính bắt chước hành vi của con người."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 2,
+      "question": "Học tăng cường là gì?",
+      "options": {
+        "A": "Học từ dữ liệu đã gán nhãn.",
+        "B": "Học thông qua tương tác với môi trường để tối đa hóa phần thưởng.",
+        "C": "Học mà không cần bất kỳ phản hồi nào.",
+        "D": "Học từ các tập dữ liệu lớn không nhãn."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 3,
+      "question": "Mạng nơ-ron nhân tạo (ANN) mô phỏng theo cấu trúc nào của con người?",
+      "options": {
+        "A": "Bộ xương.",
+        "B": "Hệ thần kinh.",
+        "C": "Hệ tuần hoàn.",
+        "D": "Hệ tiêu hóa."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "question": "Học máy bán giám sát là gì?",
+      "options": {
+        "A": "Học từ dữ liệu hoàn toàn có nhãn.",
+        "B": "Học từ dữ liệu hoàn toàn không có nhãn.",
+        "C": "Học từ cả dữ liệu có nhãn và không nhãn.",
+        "D": "Học bằng cách thử và sai."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 5,
+      "question": "Điều gì khiến học máy bán giám sát khác học máy có giám sát?",
+      "options": {
+        "A": "Không cần dữ liệu.",
+        "B": "Sử dụng ít dữ liệu có nhãn và nhiều dữ liệu không nhãn.",
+        "C": "Chỉ dùng dữ liệu không nhãn.",
+        "D": "Không có thuật toán cụ thể."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 6,
+      "question": "Lợi ích chính của học bán giám sát là gì?",
+      "options": {
+        "A": "Không cần tính toán nhiều.",
+        "B": "Không cần dữ liệu.",
+        "C": "Tận dụng dữ liệu không nhãn để tăng hiệu suất mà không tốn nhiều chi phí gán nhãn.",
+        "D": "Dễ thực hiện hơn học không giám sát."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "question": "Dữ liệu không được gán nhãn trong học bán giám sát có vai trò gì?",
+      "options": {
+        "A": "Vô dụng, chỉ để lưu trữ.",
+        "B": "Làm tăng sai số.",
+        "C": "Để thay thế dữ liệu có nhãn.",
+        "D": "Giúp cải thiện mô hình bằng cách học cấu trúc phân bố."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 8,
+      "question": "Học bán giám sát thường được sử dụng trong lĩnh vực nào?",
+      "options": {
+        "A": "Nhận dạng hình ảnh, nhận dạng giọng nói.",
+        "B": "Giải phương trình.",
+        "C": "Tính diện tích hình học.",
+        "D": "Xử lý số học trong bảng tính."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 9,
+      "question": "Kỹ thuật nào sau đây phổ biến trong học bán giám sát?",
+      "options": {
+        "A": "Self-training.",
+        "B": "Gradient boosting.",
+        "C": "Backpropagation.",
+        "D": "Stochastic descent."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 10,
+      "question": "Trong học bán giám sát, mô hình ban đầu được huấn luyện trên dữ liệu nào?",
+      "options": {
+        "A": "Dữ liệu không nhãn.",
+        "B": "Cả 2 loại cùng lúc.",
+        "C": "Dữ liệu có nhãn.",
+        "D": "Dữ liệu kiểm tra."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "question": "Khái niệm \"Trí tuệ nhân tạo\" (Artificial Intelligence) lần đầu tiên được đề xuất tại hội nghị nào?",
+      "options": {
+        "A": "Hội nghị Dartmouth năm 1956.",
+        "B": "Hội nghị Turing năm 1950.",
+        "C": "Hội nghị Loebner năm 1990.",
+        "D": "Hội nghị Asilomar năm 1974."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 12,
+      "question": "Ai được coi là người đặt nền móng cho lĩnh vực Trí tuệ nhân tạo và đưa ra thuật ngữ \"Trí tuệ nhân tạo\"?",
+      "options": {
+        "A": "Alan Turing.",
+        "B": "John McCarthy.",
+        "C": "Marvin Minsky.",
+        "D": "Allen Newell."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "question": "Mục tiêu chính của AI là gì?",
+      "options": {
+        "A": "Tạo ra các hệ thống máy tính có khả năng làm mọi thứ nhanh hơn con người.",
+        "B": "Tạo ra các hệ thống máy tính có khả năng thực hiện các công việc trí tuệ của con người.",
+        "C": "Tạo ra các hệ thống máy tính có thể thay thế hoàn toàn con người.",
+        "D": "Tạo ra các hệ thống máy tính có thể chơi các trò chơi điện tử giỏi hơn con người."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 14,
+      "question": "Lĩnh vực nào sau đây không phải là một nhánh của AI?",
+      "options": {
+        "A": "Học máy (Machine Learning)",
+        "B": "Thị giác máy tính (Computer Vision)",
+        "C": "Xử lý ngôn ngữ tự nhiên (Natural Language Processing)",
+        "D": "Lập trình web (Web Development)"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 15,
+      "question": "Điều nào sau đây có thể cải thiện hiệu suất của một tác nhân AI?",
+      "options": {
+        "A": "Nhận thức.",
+        "B": "Học tập.",
+        "C": "Quan sát.",
+        "D": "Tất cả các phương án trên."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 16,
+      "question": "Mùa đông AI (AI winter) là thuật ngữ chỉ giai đoạn nào trong lịch sử AI?",
+      "options": {
+        "A": "Giai đoạn phát triển mạnh mẽ và đạt được nhiều thành tựu đáng kể.",
+        "B": "Giai đoạn suy giảm sự quan tâm và tài trợ cho nghiên cứu AI do những kỳ vọng không thực tế.",
+        "C": "Giai đoạn bùng nổ các ứng dụng AI trong đời sống.",
+        "D": "Giai đoạn tập trung nghiên cứu các thuật toán học máy."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "question": "Các thành phần cốt lõi của một hệ thống AI là gì?",
+      "options": {
+        "A": "Dữ liệu, con người, phần cứng, phần mềm.",
+        "B": "Dữ liệu, con người, phần cứng.",
+        "C": "Dữ liệu, con người, phần mềm.",
+        "D": "Dữ liệu, con người, phần cứng, phần mềm, quy trình."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 18,
+      "question": "Lý thuyết được áp dụng trong Trí tuệ nhân tạo nhiều nhất là gì?",
+      "options": {
+        "A": "Lý thuyết giải bài toán và suy diễn thông minh.",
+        "B": "Lý thuyết biễu diễn tri thức và hệ chuyên gia.",
+        "C": "Lý thuyết nhận dạng và xử lý tiếng nói.",
+        "D": "Lý thuyết tìm kiếm may rủi."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "question": "Học máy có giám sát là gì?",
+      "options": {
+        "A": "Là thuật toán dự đoán một dữ liệu mới chưa được gán nhãn dựa trên tập dữ liệu huấn luyện.",
+        "B": "Là học thuộc các mẫu dữ liệu, sử dụng một phép đo độ tương đồng để so sánh với dữ liệu đã học.",
+        "C": "Là thuật toán dự đoán nhãn của một dữ liệu mới dựa trên tập dữ liệu huấn luyện chưa được gán nhãn.",
+        "D": "Là thuật toán dự đoán một dữ liệu mới đã được gán nhãn dựa trên tập dữ liệu huấn luyện."
+      },
+      "answer": "A"
+    },
+    {
+      "id": 20,
+      "question": "Học máy không giám sát là gì?",
+      "options": {
+        "A": "Là học thuộc các mẫu dữ liệu, sử dụng một phép đo độ tương đồng để so sánh với dữ liệu đã học.",
+        "B": "Là thuật toán dự đoán nhãn của một dữ liệu mới dựa trên tập dữ liệu huấn luyện chưa được gán nhãn.",
+        "C": "Là thuật toán dự đoán nhãn của một dữ liệu mới dựa trên tập dữ liệu huấn luyện đã được gán nhãn.",
+        "D": "Là thuật toán dự đoán một dữ liệu mới đã được gán nhãn dựa trên tập dữ liệu huấn luyện."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "question": "Dữ liệu (data) là gì trong bối cảnh học máy?",
+      "options": {
+        "A": "Một loại phần mềm dùng cho AI",
+        "B": "Thông tin mà máy có thể ghi nhận, lưu trữ và xử lý.",
+        "C": "Một mô hình học sâu",
+        "D": "Một ngôn ngữ lập trình cho AI"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 22,
+      "question": "Ví dụ nào sau đây là dạng dữ liệu văn bản?",
+      "options": {
+        "A": "Ảnh chân dung",
+        "B": "Email, bài viết, bình luận Facebook",
+        "C": "Âm thanh cuộc gọi",
+        "D": "Dữ liệu cảm biến tốc độ xe"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 23,
+      "question": "Dữ liệu dạng số (số liệu) có thể là gì?",
+      "options": {
+        "A": "Ảnh món ăn",
+        "B": "Điểm thi, số lượt xem video, nhiệt độ",
+        "C": "Bài hát",
+        "D": "Video TikTok"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "question": "Trong ví dụ phân loại trái cây (táo vs chuối), dữ liệu nào là dữ liệu huấn luyện?",
+      "options": {
+        "A": "Ảnh chưa gắn nhãn để kiểm tra",
+        "B": "Ảnh táo và chuối đã gắn nhãn đúng",
+        "C": "Các đặc trưng do máy tự sinh",
+        "D": "Kết quả dự đoán của mô hình"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "question": "Tại sao dữ liệu không chất lượng có thể làm máy học sai?",
+      "options": {
+        "A": "Vì mô hình cần ít dữ liệu hơn",
+        "B": "Vì dữ liệu sai hoặc nhãn sai sẽ dạy mô hình theo hướng sai",
+        "C": "Vì dữ liệu thừa lúc nào cũng tốt",
+        "D": "Vì dữ liệu đa dạng làm mô hình dễ học hơn"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 26,
+      "question": "Một ví dụ ứng dụng AI cần dữ liệu âm thanh là gì?",
+      "options": {
+        "A": "Nhận diện khuôn mặt",
+        "B": "Dự đoán điểm thi",
+        "C": "Nhận diện giọng nói",
+        "D": "Gợi ý video YouTube"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 27,
+      "question": "Bước đầu tiên trong quy trình máy học thường là gì?",
+      "options": {
+        "A": "Triển khai mô hình lên production",
+        "B": "Thu thập dữ liệu",
+        "C": "Đánh giá mô hình",
+        "D": "Tối ưu hyperparameter"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 28,
+      "question": "Tiền xử lý dữ liệu không nhằm mục đích nào dưới đây?",
+      "options": {
+        "A": "Làm sạch dữ liệu",
+        "B": "Chuẩn hóa dữ liệu",
+        "C": "Làm cho dữ liệu thô hoàn toàn không thể đọc được",
+        "D": "Mã hóa dữ liệu phân loại"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "question": "Mã hóa dữ liệu phân loại thường là gì?",
+      "options": {
+        "A": "Đổi chữ thành số (ví dụ: Nam→1, Nữ→0)",
+        "B": "Lưu ảnh dưới dạng JPEG",
+        "C": "Tách tập huấn luyện và kiểm tra",
+        "D": "Cân bằng ánh sáng"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 30,
+      "question": "Bước nào sau đây là bước trong tiền xử lý ảnh khuôn mặt?",
+      "options": {
+        "A": "Cắt khuôn mặt (face detection & cropping)",
+        "B": "Gán nhãn tự động không kiểm soát",
+        "C": "Tăng kích thước ảnh lên vô hạn",
+        "D": "Xóa hoàn toàn thông tin về mắt"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 31,
+      "question": "Trong tiền xử lý, chuẩn hóa pixel thường làm gì?",
+      "options": {
+        "A": "Chuyển giá trị pixel về khoảng nhỏ hơn, ví dụ chia cho 255",
+        "B": "Chuyển ảnh sang PDF",
+        "C": "Xóa mọi pixel có màu trắng",
+        "D": "Tăng kích thước file để mô hình chậm hơn"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 32,
+      "question": "Rút gọn chiều dữ liệu (dimensionality reduction) nhằm mục tiêu gì?",
+      "options": {
+        "A": "Tăng số đặc trưng vô hạn",
+        "B": "Giảm số đặc trưng không cần thiết",
+        "C": "Chuyển dữ liệu số thành văn bản",
+        "D": "Chỉ dùng cho dữ liệu âm thanh"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 33,
+      "question": "Tách tập dữ liệu thường để gì?",
+      "options": {
+        "A": "Chỉ dùng tập huấn luyện, không kiểm tra",
+        "B": "Tách ra tập huấn luyện, kiểm tra, kiểm định",
+        "C": "Xóa tập kiểm tra",
+        "D": "Gắn nhãn dữ liệu tự động"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "question": "Big Data thường có đặc điểm nào sau đây?",
+      "options": {
+        "A": "Lượng dữ liệu rất lớn, đa nguồn, đa định dạng",
+        "B": "Luôn ở dạng văn bản thuần",
+        "C": "Luôn nhỏ gọn và tĩnh",
+        "D": "Không thể dùng cho học máy"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 35,
+      "question": "Mối quan hệ giữa Big Data và Học Máy được ví như thế nào?",
+      "options": {
+        "A": "Big Data là động cơ, Học Máy là nhiên liệu",
+        "B": "Big Data là nguyên liệu, Học Máy là công cụ xử lý",
+        "C": "Hai thứ hoàn toàn tách rời",
+        "D": "Học Máy sản xuất Big Data"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 36,
+      "question": "Ứng dụng nào sau đây cần Big Data để đạt hiệu quả cao?",
+      "options": {
+        "A": "Nhận diện khuôn mặt trên quy mô lớn",
+        "B": "Viết một email cá nhân",
+        "C": "Vẽ tay một bức tranh nhỏ",
+        "D": "Tạo một tài liệu Word"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 37,
+      "question": "Ví dụ nhận diện chữ viết tay cần dữ liệu như thế nào?",
+      "options": {
+        "A": "Một vài ảnh chữ viết tay là đủ",
+        "B": "Hàng ngàn ảnh chữ viết tay của nhiều người, có nhãn đúng",
+        "C": "Chỉ dữ liệu âm thanh",
+        "D": "Không cần nhãn"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 38,
+      "question": "Face alignment (căn chỉnh khuôn mặt) nhằm mục tiêu gì?",
+      "options": {
+        "A": "Xoay khuôn mặt để mắt, miệng thẳng hàng",
+        "B": "Loại bỏ mũi khỏi ảnh",
+        "C": "Tăng nhiễu trong ảnh",
+        "D": "Chuyển ảnh sang video"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 39,
+      "question": "Chuyển ảnh về mức xám (grayscale) có thể giúp xử lý việc gì?",
+      "options": {
+        "A": "Giảm độ phức tạp nếu màu không cần thiết",
+        "B": "Làm mất thông tin kích thước",
+        "C": "Tăng số kênh màu",
+        "D": "Biến ảnh thành âm thanh"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 40,
+      "question": "Ví dụ nào sau đây không phải là dữ liệu cảm biến?",
+      "options": {
+        "A": "Tốc độ xe",
+        "B": "Độ rung",
+        "C": "Nhịp tim",
+        "D": "Bài viết Facebook"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 41,
+      "question": "AI tạo sinh (Generative AI) là phương án nào sau đây?",
+      "options": {
+        "A": "AI có khả năng tạo ra nội dung mới như văn bản, hình ảnh, âm thanh",
+        "B": "AI có khả năng nhận dạng và phân loại dữ liệu",
+        "C": "AI có khả năng tự động hóa các tác vụ",
+        "D": "AI có khả năng học hỏi và thích nghi với môi trường mới"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "question": "AI hẹp (Narrow AI) có đặc điểm nổi bật nào sau đây?",
+      "options": {
+        "A": "Tự nhận thức như con người",
+        "B": "Chỉ thực hiện tốt một nhiệm vụ cụ thể",
+        "C": "Sáng tạo nội dung mới liên tục",
+        "D": "Phân tích cảm xúc con người"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "question": "Hệ thống xe tự lái là ứng dụng của loại AI nào sau đây?",
+      "options": {
+        "A": "AI bộ nhớ giới hạn (Limited Memory)",
+        "B": "AI phản ứng (Reactive Machines)",
+        "C": "AI tự nhận thức (Self-aware AI)",
+        "D": "AI tổng quát (General AI)"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 44,
+      "question": "Chương trình máy tính Deep Blue của IBM đánh bại kỳ thủ cờ vua nổi tiếng Garry Kasparov là ứng dụng tiêu biểu của loại AI nào sau đây?",
+      "options": {
+        "A": "AI chuyên biệt (Narrow AI)",
+        "B": "AI tự nhận thức (Self-aware AI)",
+        "C": "AI phản ứng (Reactive Machines)",
+        "D": "AI bộ nhớ hạn chế (Limited Memory)"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 45,
+      "question": "Chương trình máy tính AlphaGo của Google DeepMind đánh bại nhà vô địch cờ vây số 1 thế giới Lee Sedol là ứng dụng tiêu biểu của loại AI nào sau đây?",
+      "options": {
+        "A": "AI chuyên biệt (Narrow AI)",
+        "B": "AI tự nhận thức (Self-aware AI)",
+        "C": "AI phản ứng (Reactive Machines)",
+        "D": "AI bộ nhớ hạn chế (Limited Memory)"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 46,
+      "question": "Quyền riêng tư trong AI liên quan đến vấn đề nào sau đây?",
+      "options": {
+        "A": "AI thu thập, lưu trữ và xử lý thông tin cá nhân của người dùng",
+        "B": "Lương của kỹ sư AI",
+        "C": "AI có thể học ngôn ngữ tự nhiên",
+        "D": "Chi phí sử dụng AI"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "question": "Đạo đức AI đề cập đến nội dung nào sau đây?",
+      "options": {
+        "A": "Phát triển AI có trách nhiệm, công bằng và minh bạch",
+        "B": "Đảm bảo AI không bao giờ sai",
+        "C": "Thiết kế AI biết phân biệt thiện ác",
+        "D": "Lập trình AI giống cảm xúc con người"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 48,
+      "question": "Trách nhiệm đạo đức trong quyết định của AI thuộc về ai?",
+      "options": {
+        "A": "Người thiết kế, huấn luyện và triển khai AI",
+        "B": "Chính AI",
+        "C": "Người dùng AI cuối cùng",
+        "D": "Không ai cả"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "question": "Một trong những rủi ro của AI là gì?",
+      "options": {
+        "A": "Tạo ra quyết định sai lệch gây ảnh hưởng đến con người",
+        "B": "Làm tăng tốc độ mạng internet",
+        "C": "Tự sửa lỗi phần mềm",
+        "D": "Giảm tiêu thụ điện"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 50,
+      "question": "AI có thể gây nguy cơ gì với quyền riêng tư?",
+      "options": {
+        "A": "Theo dõi và phân tích hành vi người dùng mà không xin phép",
+        "B": "Không lưu lại thông tin nào",
+        "C": "Giúp người dùng ẩn danh tốt hơn",
+        "D": "Ngăn chặn xâm nhập dữ liệu"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 51,
+      "question": "Khi AI thay thế công việc, điều nào sau đây là đúng?",
+      "options": {
+        "A": "Một số nghề mất đi, một số nghề mới xuất hiện",
+        "B": "Tất cả công việc sẽ biến mất",
+        "C": "Chỉ có lao động chân tay bị ảnh hưởng",
+        "D": "Tất cả mọi người sẽ thất nghiệp"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 52,
+      "question": "Một trong những nghề nghiệp mới do AI tạo ra là gì?",
+      "options": {
+        "A": "Chuyên gia đạo đức AI",
+        "B": "Kỹ thuật viên điện lạnh",
+        "C": "Nông dân canh tác truyền thống",
+        "D": "Thợ rèn"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 53,
+      "question": "Kỹ năng liên quan đến dữ liệu nào được ưu tiên trong tương lai?",
+      "options": {
+        "A": "Phân tích dữ liệu lớn (big data)",
+        "B": "Tìm kiếm Google",
+        "C": "Nhập liệu Excel",
+        "D": "In ấn báo cáo"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 54,
+      "question": "AI có thể thay thế hiệu quả công việc nào dưới đây?",
+      "options": {
+        "A": "Nhân viên tổng hợp báo cáo",
+        "B": "Nhà văn sáng tạo",
+        "C": "Luật sư tòa án",
+        "D": "Cố vấn tâm lý"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 55,
+      "question": "AI phân tích dữ liệu để làm gì?",
+      "options": {
+        "A": "Ra quyết định tốt hơn",
+        "B": "Đoán mò xu hướng",
+        "C": "Tránh tiếp xúc AI",
+        "D": "Viết văn sáng tạo hơn"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 56,
+      "question": "Thành phần cơ bản nhất của mạng nơ-ron là gì?",
+      "options": {
+        "A": "Tập dữ liệu.",
+        "B": "Hàm mất mát.",
+        "C": "Nơ-ron nhân tạo (perceptron).",
+        "D": "Mạng hồi tiếp."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 57,
+      "question": "Khi sử dụng ChatGPT để tạo ảnh, người dùng cần cung cấp nội dung nào dưới đây để đạt được kết quả tốt nhất?",
+      "options": {
+        "A": "Ảnh",
+        "B": "Dữ liệu",
+        "C": "Một mô tả chi tiết",
+        "D": "Tất cả đều sai"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 58,
+      "question": "Một trong những yếu tố quan trọng trong việc tạo ảnh là gì?",
+      "options": {
+        "A": "Dữ liệu của người dùng",
+        "B": "Người dùng đưa ảnh mẫu vào",
+        "C": "Một mô tả chi tiết của người dùng",
+        "D": "Sự sáng tạo của người dùng"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 59,
+      "question": "Tại sao việc cung cấp mô tả chi tiết lại quan trọng khi tạo ảnh bằng ChatGPT?",
+      "options": {
+        "A": "Để giao tiếp hiệu quả hơn",
+        "B": "Để tăng tốc độ tạo ảnh",
+        "C": "Để hình ảnh tạo ra phù hợp với mong muốn",
+        "D": "Không quan trọng"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 60,
+      "question": "Cấu trúc mô tả hình ảnh bao gồm những thành phần nào?",
+      "options": {
+        "A": "Hành động hoặc trạng thái, phong cách thể hiện, bối cảnh, chi tiết bổ sung, chất lượng ảnh.",
+        "B": "Chủ thể chính, hành động hoặc trạng thái, chi tiết bổ sung, chất lượng ảnh.",
+        "C": "Chủ thể chính, hành động hoặc trạng thái, phong cách thể hiện, bối cảnh, chi tiết bổ sung, chất lượng ảnh.",
+        "D": "Chủ thể chính, hành động hoặc trạng thái, phong cách thể hiện, đối tượng, chi tiết bổ sung, chất lượng ảnh."
+      },
+      "answer": "C"
+    },
+    {
+      "id": 61,
+      "question": "Câu lệnh nào đúng để yêu cầu ChatGPT tạo kịch bản video với một chủ đề cụ thể?",
+      "options": {
+        "A": "Xin hãy viết cho tôi một phim.",
+        "B": "Hãy tạo cho tôi một câu chuyện hay với chủ đề: \"…\"",
+        "C": "Tạo một video theo ý tôi.",
+        "D": "Viết một kịch bản video bất kỳ."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 62,
+      "question": "Các thành phần nào cần xuất hiện trong mỗi đoạn nội dung của kịch bản video được tạo bởi ChatGPT?",
+      "options": {
+        "A": "Gợi ý hình ảnh và tiêu đề",
+        "B": "Gợi ý lời thoại và gợi ý nội dung hình ảnh",
+        "C": "Mô tả câu chuyện và nhân vật",
+        "D": "Chỉ cần một lời thoại"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 63,
+      "question": "Điền vào dấu … để được một kịch bản tạo video hoàn chỉnh: Hãy tạo cho tôi một câu chuyện hay với … mỗi đoạn nội dung cần kèm theo gợi ý lời thoại, gợi ý nội dung hình ảnh.",
+      "options": {
+        "A": "Tình huống",
+        "B": "Chủ đề",
+        "C": "Nội dung",
+        "D": "Khán giả"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 64,
+      "question": "Trong sáng tạo nội dung, thị trường mục tiêu được định nghĩa là gì?",
+      "options": {
+        "A": "Tất cả mọi người",
+        "B": "Nhóm người cụ thể có nhu cầu và sở thích chung",
+        "C": "Những người yêu thích nghệ thuật",
+        "D": "Khán giả số một"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 65,
+      "question": "Một trong những lợi ích của việc sử dụng nội dung đa dạng là gì?",
+      "options": {
+        "A": "Chỉ tốn nhiều thời gian",
+        "B": "Giúp bảo đảm không ai quan tâm đến doanh nghiệp",
+        "C": "Tăng cường khả năng tiếp cận và tạo sự thu hút",
+        "D": "Tăng chi phí sản xuất nội dung"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 66,
+      "question": "Để bắt đầu quá trình sáng tạo nội dung, điều gì là cần thiết nhất?",
+      "options": {
+        "A": "Công cụ thu âm",
+        "B": "Nguồn cảm hứng",
+        "C": "Kỹ năng viết",
+        "D": "Phần mềm chỉnh sửa"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 67,
+      "question": "Để sáng tác nhạc bằng AI ta sử dụng AI nào sau đây?",
+      "options": {
+        "A": "ChatGPT và Gamma",
+        "B": "Gamma và Suno",
+        "C": "ChatGPT và Suno",
+        "D": "Không có đáp án đúng"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 68,
+      "question": "Hãy nêu cấu trúc câu lệnh chi tiết để yêu cầu ChatGPT sáng tác nhạc?",
+      "options": {
+        "A": "Yêu cầu, nhiệm vụ, chủ đề, đối tượng người nghe, cảm xúc muốn truyền tải, ngôn ngữ.",
+        "B": "Nhiệm vụ, chủ đề, đối tượng người nghe, cảm xúc muốn truyền tải, ngôn ngữ, yêu cầu khác.",
+        "C": "Đóng vai, chủ đề, đối tượng người nghe, cảm xúc muốn truyền tải, ngôn ngữ, yêu cầu khác.",
+        "D": "Đóng vai, nhiệm vụ, chủ đề, đối tượng người nghe, cảm xúc muốn truyền tải, ngôn ngữ, yêu cầu khác."
+      },
+      "answer": "D"
+    },
+    {
+      "id": 69,
+      "question": "Nội dung hình ảnh trong kịch bản video nên có chức năng gì?",
+      "options": {
+        "A": "Chỉ để trang trí",
+        "B": "Làm cho video dài hơn",
+        "C": "Hỗ trợ trực quan cho nội dung câu chuyện",
+        "D": "Làm cho người xem thấy nhàm chán"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 70,
+      "question": "Lời thoại trong kịch bản video có vai trò gì?",
+      "options": {
+        "A": "Ghi lại âm thanh.",
+        "B": "Diễn tả cảm xúc nhân vật.",
+        "C": "Chỉ định thời gian.",
+        "D": "Tạo nhạc nền."
+      },
+      "answer": "B"
+    },
+    {
+      "id": 71,
+      "question": "Thành phần nào sau đây KHÔNG phải là một phần của hệ thống học tăng cường?",
+      "options": {
+        "A": "Agent",
+        "B": "Environment",
+        "C": "Classifier",
+        "D": "Reward"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 72,
+      "question": "Trong học tăng cường, 'chính sách' (policy) là gì?",
+      "options": {
+        "A": "Quy tắc chọn hành động tại mỗi trạng thái",
+        "B": "Cách tính phần thưởng",
+        "C": "Cách đo lường độ chính xác của mô hình",
+        "D": "Tập dữ liệu huấn luyện"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 73,
+      "question": "Thuật ngữ 'hàm giá trị' (value function) thể hiện điều gì?",
+      "options": {
+        "A": "Tổng giá trị của tất cả hành động",
+        "B": "Giá trị kỳ vọng của phần thưởng nếu theo một chính sách",
+        "C": "Giá trị tối đa của trạng thái ban đầu",
+        "D": "Mức độ chính xác của mô hình"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 74,
+      "question": "Q-learning là một thuật toán học tăng cường dựa trên nội dung nào sau đây?",
+      "options": {
+        "A": "Dựa trên mô hình",
+        "B": "Không dựa trên mô hình (model-free)",
+        "C": "Dựa trên phân cụm",
+        "D": "Có giám sát"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 75,
+      "question": "Chọn phát biểu đúng về học tăng cường sâu (Deep RL):",
+      "options": {
+        "A": "Sử dụng mạng nơ-ron để học chính sách hoặc giá trị",
+        "B": "Không sử dụng bất kỳ mô hình học máy nào",
+        "C": "Không áp dụng được vào trò chơi hoặc robot",
+        "D": "Chỉ dùng trong thị giác máy tính"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 76,
+      "question": "Lớp nào sau đây không thay đổi kích thước dữ liệu đầu ra?",
+      "options": {
+        "A": "Lớp ẩn (hidden layer)",
+        "B": "Lớp đầu vào (input layer)",
+        "C": "Lớp đầu ra (output layer)",
+        "D": "Cả ba đều có thể thay đổi kích thước"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 77,
+      "question": "Hàm kích hoạt (activation function) có tác dụng gì trong ANN?",
+      "options": {
+        "A": "Tăng tốc độ tính toán",
+        "B": "Tạo ra tính phi tuyến",
+        "C": "Giảm số lượng nơ-ron",
+        "D": "Giảm độ phức tạp mô hình"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 78,
+      "question": "Hàm kích hoạt phổ biến nào sau đây thường dùng trong mạng sâu?",
+      "options": {
+        "A": "Linear",
+        "B": "Sigmoid",
+        "C": "ReLU",
+        "D": "Logarithmic"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 79,
+      "question": "Quá trình 'lan truyền ngược' (backpropagation) dùng để làm gì?",
+      "options": {
+        "A": "Cập nhật trọng số của mạng nơ-ron",
+        "B": "Giảm số lượng lớp",
+        "C": "Phân loại đầu ra",
+        "D": "Tăng tốc độ học"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 80,
+      "question": "Thành phần nào điều chỉnh mức độ học của mô hình?",
+      "options": {
+        "A": "Epoch",
+        "B": "Learning rate",
+        "C": "Batch size",
+        "D": "Activation function"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 81,
+      "question": "Overfitting xảy ra khi nào?",
+      "options": {
+        "A": "Mô hình học quá tốt dữ liệu huấn luyện nhưng kém dữ liệu mới",
+        "B": "Mô hình không thể học",
+        "C": "Mô hình học quá ít",
+        "D": "Mô hình dự đoán hoàn hảo mọi trường hợp"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 82,
+      "question": "Tập dữ liệu validation dùng để làm gì?",
+      "options": {
+        "A": "Huấn luyện mô hình",
+        "B": "Kiểm tra sau khi huấn luyện",
+        "C": "Điều chỉnh siêu tham số và đánh giá mô hình trong quá trình huấn luyện",
+        "D": "Không có tác dụng gì"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 83,
+      "question": "Nếu ANN có quá nhiều lớp và nơ-ron, có thể gặp vấn đề gì?",
+      "options": {
+        "A": "Underfitting",
+        "B": "Mô hình sẽ bị lỗi ngay lập tức",
+        "C": "Mô hình học nhanh hơn",
+        "D": "Dễ bị overfitting và tốn tài nguyên"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 84,
+      "question": "Self-training là kỹ thuật như thế nào?",
+      "options": {
+        "A": "Sử dụng mô hình học từ dữ liệu không nhãn",
+        "B": "Gán nhãn giả cho dữ liệu không nhãn bằng chính mô hình hiện tại",
+        "C": "Không cần mô hình ban đầu",
+        "D": "Học bằng cách lặp lại dữ liệu"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 85,
+      "question": "Co-training trong học bán giám sát hoạt động thế nào?",
+      "options": {
+        "A": "Hai mô hình học song song, mỗi mô hình học từ một phần đặc trưng khác nhau",
+        "B": "Một mô hình học cả có nhãn và không nhãn cùng lúc",
+        "C": "Mô hình không sử dụng bất kỳ dữ liệu có nhãn nào",
+        "D": "Mô hình chính học và truyền kiến thức cho mô hình phụ"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 86,
+      "question": "Điều kiện giúp học bán giám sát hoạt động hiệu quả nhất là gì?",
+      "options": {
+        "A": "Dữ liệu không nhãn giống hoàn toàn dữ liệu có nhãn",
+        "B": "Dữ liệu không nhãn có cấu trúc tương tự và hỗ trợ phân tách tốt các lớp",
+        "C": "Không cần quan tâm đến phân bố dữ liệu",
+        "D": "Sử dụng càng nhiều mô hình càng tốt"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 87,
+      "question": "Hãy chỉ ra hạn chế của Machine Learning?",
+      "options": {
+        "A": "Không có khả năng sử dụng các thuật toán để phân tích những thông tin có liên quan",
+        "B": "Không có khả năng xử lý dữ liệu với số chiều lớn",
+        "C": "Không được huấn luyện",
+        "D": "Không có khả năng đưa ra quyết định"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 88,
+      "question": "Hãy nêu các bước xây dựng mô hình học máy?",
+      "options": {
+        "A": "Thu thập dữ liệu, chuẩn bị dữ liệu, lựa chọn mô hình, huấn luyện mô hình, đánh giá mô hình, thay đổi tham số, áp dụng mô hình",
+        "B": "Thu thập dữ liệu, chuẩn bị dữ liệu, đánh giá mô hình, thay đổi tham số, áp dụng mô hình",
+        "C": "Thu thập dữ liệu, chuẩn bị dữ liệu, lựa chọn mô hình, huấn luyện mô hình, đánh giá mô hình",
+        "D": "Lựa chọn mô hình, huấn luyện mô hình, đánh giá mô hình, thay đổi tham số, áp dụng mô hình"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 89,
+      "question": "Mục đích chính của học máy là gì?",
+      "options": {
+        "A": "Lập trình máy tính để thực hiện các nhiệm vụ cụ thể",
+        "B": "Huấn luyện máy tính để tự học từ dữ liệu",
+        "C": "Tạo ra máy tính có trí tuệ nhân tạo",
+        "D": "Tối ưu hóa các thuật toán máy học"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 90,
+      "question": "Khi dữ liệu có nhiều giá trị thiếu (missing), bước tiền xử lý phù hợp là gì?",
+      "options": {
+        "A": "Bỏ hoàn toàn cột/thuộc tính nếu tỷ lệ missing cao",
+        "B": "Thay thế bằng giá trị trung bình/median hoặc sử dụng imputation",
+        "C": "Giữ nguyên giá trị missing và huấn luyện mô hình",
+        "D": "Cả (1) và (2) tùy ngữ cảnh"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 91,
+      "question": "Tại sao cần chuẩn hóa dữ liệu (normalization) trước khi huấn luyện?",
+      "options": {
+        "A": "Để tất cả đặc trưng có cùng thang đo, giúp thuật toán hội tụ nhanh và công bằng",
+        "B": "Để làm cho dữ liệu dài hơn",
+        "C": "Để chuyển dữ liệu sang ảnh",
+        "D": "Để gán nhãn dữ liệu"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 92,
+      "question": "One-hot encoding dùng cho loại biến nào?",
+      "options": {
+        "A": "Biến số liên tục",
+        "B": "Biến phân loại dạng danh mục (categorical)",
+        "C": "Dữ liệu ảnh",
+        "D": "Chuỗi thời gian"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 93,
+      "question": "Khi nào nên sử dụng giảm chiều dữ liệu (PCA)?",
+      "options": {
+        "A": "Khi muốn tăng số chiều để làm mô hình phức tạp hơn",
+        "B": "Khi muốn giảm số đặc trưng, loại bỏ đa cộng tuyến và giảm nhiễu",
+        "C": "Khi dữ liệu là văn bản thuần",
+        "D": "Khi chỉ có một feature duy nhất"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 94,
+      "question": "Nêu ý nghĩa của việc chia tập dữ liệu thành các tập train/test/validation?",
+      "options": {
+        "A": "Đánh giá khả năng tổng quát hóa của mô hình",
+        "B": "Chỉ để tăng kích thước bộ nhớ",
+        "C": "Làm cho mô hình luôn overfit",
+        "D": "Xóa dữ liệu thừa"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 95,
+      "question": "Trong tiền xử lý ảnh: vì sao cần resize ảnh về cùng kích thước như 112×112?",
+      "options": {
+        "A": "Để mô hình nhận đầu vào đồng đều và tiết kiệm bộ nhớ",
+        "B": "Để ảnh mất toàn bộ chi tiết",
+        "C": "Để tăng kích thước dữ liệu gốc",
+        "D": "Để biến ảnh thành âm thanh"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 96,
+      "question": "Hãy nêu hệ quả nếu nhãn trong dữ liệu bị gán sai nhiều (label noise)?",
+      "options": {
+        "A": "Mô hình học chính xác hơn",
+        "B": "Mô hình có thể học sai và hiệu năng giảm",
+        "C": "Dữ liệu trở nên sạch hơn",
+        "D": "Không ảnh hưởng"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 97,
+      "question": "Cân bằng ánh sáng và độ tương phản trong ảnh giúp gì cho nhận diện khuôn mặt?",
+      "options": {
+        "A": "Giúp khuôn mặt rõ ràng hơn, giảm sai số do điều kiện ánh sáng",
+        "B": "Làm méo mó toàn bộ biểu cảm",
+        "C": "Thay đổi nhãn của dữ liệu",
+        "D": "Không có ích"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 98,
+      "question": "Nêu tác dụng của việc đa dạng dữ liệu (nhiều người, nhiều kiểu viết) trong bài toán nhận diện chữ viết tay?",
+      "options": {
+        "A": "Giảm khả năng tổng quát hóa",
+        "B": "Làm mô hình dễ overfit",
+        "C": "Cải thiện khả năng mô hình nhận diện cho nhiều kiểu chữ khác nhau",
+        "D": "Làm chậm việc huấn luyện vô ích"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 99,
+      "question": "Vì sao trong nhận diện khuôn mặt: quá trình 'Face detection & cropping' cần làm kỹ?",
+      "options": {
+        "A": "Nếu cắt sai vị trí, mô hình nhận diện sẽ gặp nhiễu và sai",
+        "B": "Cắt sai làm tăng dung lượng file",
+        "C": "Cắt khuôn mặt không quan trọng",
+        "D": "Chỉ để làm đẹp hình ảnh"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 100,
+      "question": "Nêu thách thức khi dữ liệu quá lớn (Big Data)?",
+      "options": {
+        "A": "Chỉ việc lưu trữ là đủ, không cần xử lý",
+        "B": "Lưu trữ, xử lý phân tán, đảm bảo chất lượng và bảo mật",
+        "C": "Luôn dễ dàng xử lý bằng máy tính cá nhân",
+        "D": "Luôn có nhãn sẵn"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 101,
+      "question": "Trong pipeline preprocessing, 'loại bỏ trùng lặp' nhằm mục tiêu gì?",
+      "options": {
+        "A": "Giảm bias do bản ghi lặp",
+        "B": "Tăng số lượng bản ghi",
+        "C": "Thay đổi nhãn của dữ liệu",
+        "D": "Phân tách tập huấn luyện"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 102,
+      "question": "Ta có thể làm gì để giảm ảnh hưởng của outlier?",
+      "options": {
+        "A": "Dùng scaling robust (ví dụ median, IQR) hoặc loại bỏ outlier",
+        "B": "Luôn dùng mean cho scaling",
+        "C": "Không làm gì cả",
+        "D": "Thêm nhiễu cho dữ liệu"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 103,
+      "question": "Một hệ thống gợi ý (recommendation) cần dữ liệu nào để cá nhân hoá tốt?",
+      "options": {
+        "A": "Lịch sử xem, lượt thích, thời gian xem của nhiều người",
+        "B": "Một hình ảnh duy nhất",
+        "C": "Dữ liệu không có nhãn",
+        "D": "Chỉ metadata của video"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 104,
+      "question": "Khi xử lý dữ liệu văn bản thô (text), bước tiền xử lý thường gặp là:",
+      "options": {
+        "A": "Tokenization, lowercasing, loại stopwords, stemming/lemmatization",
+        "B": "Resize ảnh 224×224",
+        "C": "Chuyển text thành audio",
+        "D": "One-hot encode ảnh"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 105,
+      "question": "Nếu muốn giữ nhiều thông tin màu trong nhận diện, ta không nên làm gì?",
+      "options": {
+        "A": "Chuyển sang grayscale nếu màu quan trọng",
+        "B": "Giữ 3 kênh màu RGB",
+        "C": "Chuẩn hóa pixel trên từng kênh",
+        "D": "Áp augmentation màu (color jitter) có kiểm soát"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 106,
+      "question": "Trong thực tế, dữ liệu huấn luyện lớn nhưng nhãn kém chất lượng — chiến lược tốt là làm gì?",
+      "options": {
+        "A": "Tiền xử lý nhãn (clean labels), dùng kỹ thuật robust learning, hoặc kết hợp dữ liệu có nhãn chất lượng hơn",
+        "B": "Bỏ hết dữ liệu",
+        "C": "Giữ nguyên và hy vọng mô hình tự sửa",
+        "D": "Chỉ dùng tập test"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 107,
+      "question": "Độ phân giải ảnh vào ảnh hưởng gì đến mô hình?",
+      "options": {
+        "A": "Quyết định lượng thông tin chi tiết mà mô hình có thể học; quá thấp mất thông tin, quá cao tốn tài nguyên",
+        "B": "Không ảnh hưởng",
+        "C": "Chỉ ảnh hưởng tới màu sắc",
+        "D": "Làm thay đổi nhãn"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 108,
+      "question": "Cross-validation dùng để làm gì?",
+      "options": {
+        "A": "Đánh giá ổn định và khả năng tổng quát hóa mô hình bằng cách huấn luyện/test trên nhiều folds",
+        "B": "Tăng kích thước dataset",
+        "C": "Chỉ dùng cho dữ liệu ảnh",
+        "D": "Làm cho mô hình chạy chậm vô ích"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 109,
+      "question": "Khi xây dựng dataset cho nhận diện khuôn mặt, điều kiện thu thập dữ liệu tốt bao gồm:",
+      "options": {
+        "A": "Ảnh từ nhiều người, nhiều góc nhìn, nhiều điều kiện ánh sáng, có nhãn chính xác",
+        "B": "Chỉ ảnh selfie từ một người",
+        "C": "Chỉ ảnh đen trắng cũ",
+        "D": "Ảnh không có nhãn"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 110,
+      "question": "Chatbot trong dịch vụ khách hàng có vai trò chính là gì?",
+      "options": {
+        "A": "Thay thế hoàn toàn con người trong công việc",
+        "B": "Tự động trả lời nhanh các câu hỏi thường gặp",
+        "C": "Quản lý kho bãi và chuỗi cung ứng",
+        "D": "Dự báo biến đổi khí hậu"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 111,
+      "question": "AI hẹp (Narrow AI) có đặc điểm gì?",
+      "options": {
+        "A": "Có khả năng tự nhận thức",
+        "B": "Thực hiện một nhiệm vụ cụ thể với hiệu suất cao",
+        "C": "Thay thế toàn bộ hoạt động của con người",
+        "D": "Có khả năng suy nghĩ như con người"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 112,
+      "question": "Một ví dụ phổ biến của AI hẹp trong đời sống là gì?",
+      "options": {
+        "A": "ChatGPT tạo văn bản",
+        "B": "Robot tự nhận thức",
+        "C": "Hệ thống nhận diện khuôn mặt trên điện thoại",
+        "D": "AI siêu trí tuệ"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 113,
+      "question": "AI trong phân tích dữ liệu khách hàng giúp doanh nghiệp điều gì?",
+      "options": {
+        "A": "Chỉ tập trung bán hàng truyền thống",
+        "B": "Dự đoán xu hướng tiêu dùng, hành vi khách hàng",
+        "C": "Thay thế toàn bộ nhân viên marketing",
+        "D": "Xây dựng mô hình khí hậu toàn cầu"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 114,
+      "question": "Nguy cơ lớn nhất khi AI học từ dữ liệu thiên lệch là gì?",
+      "options": {
+        "A": "AI đưa ra kết quả công bằng hơn",
+        "B": "AI vẫn hoạt động chính xác",
+        "C": "AI đưa ra kết quả sai lệch và thiếu công bằng",
+        "D": "AI trở nên có ý thức"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 115,
+      "question": "AI tổng quát (AGI) khác với AI hẹp ở điểm nào?",
+      "options": {
+        "A": "Chỉ làm được một nhiệm vụ cụ thể",
+        "B": "Có khả năng tự nhận thức",
+        "C": "Có thể học hỏi, thích nghi và áp dụng kiến thức vào nhiều tình huống khác nhau",
+        "D": "Đã được ứng dụng rộng rãi trên thị trường"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 116,
+      "question": "Trong quy trình tự động hóa dịch vụ khách hàng, khi gặp câu hỏi phức tạp thì chatbot sẽ làm gì?",
+      "options": {
+        "A": "Tự động từ chối trả lời",
+        "B": "Chuyển cho nhân viên con người xử lý",
+        "C": "Xóa dữ liệu khách hàng",
+        "D": "Đưa ra câu trả lời sai"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 117,
+      "question": "Tại sao AI siêu trí tuệ (Superintelligent AI) gây lo ngại cho nhân loại?",
+      "options": {
+        "A": "Vì nó không thực hiện được các tác vụ phức tạp",
+        "B": "Vì nó chưa bao giờ được nghiên cứu",
+        "C": "Vì nó có khả năng vượt xa trí tuệ con người, tiềm ẩn rủi ro kiểm soát",
+        "D": "Vì nó chỉ hoạt động trong môi trường hẹp"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 118,
+      "question": "Phân tích dữ liệu khách hàng bằng AI mang lại lợi ích nào sau đây khó đạt được bằng phương pháp thủ công?",
+      "options": {
+        "A": "Tạo hóa đơn nhanh hơn",
+        "B": "Dự đoán chính xác khách hàng sắp rời bỏ dịch vụ",
+        "C": "Tổ chức hội nghị khách hàng",
+        "D": "Giảm chi phí điện nước"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 119,
+      "question": "Trong phân loại theo chức năng, 'Lý thuyết về tâm trí' (Theory of Mind) của AI tập trung vào điều gì?",
+      "options": {
+        "A": "Phân tích cảm xúc, ý định và suy nghĩ của con người",
+        "B": "Lưu trữ dữ liệu khách hàng",
+        "C": "Tự động hóa quy trình sản xuất",
+        "D": "Giải quyết vấn đề toán học cơ bản"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 120,
+      "question": "Sinh viên muốn dùng ChatGPT để lập trình tạo ra một ứng dụng ghi chú đơn giản. Tiêu chí nào quan trọng nhất để đánh giá chất lượng hỗ trợ từ ChatGPT?",
+      "options": {
+        "A": "Đoạn mã càng dài càng tốt",
+        "B": "Giao diện phải dùng React hoặc Vue",
+        "C": "Tính đơn giản, hoạt động đúng, dễ hiểu và dễ sửa đổi",
+        "D": "Mã có sử dụng thư viện phức tạp"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 121,
+      "question": "Khi sử dụng ChatGPT để học lập trình, đâu là dấu hiệu cho thấy sinh viên đang học thụ động, không hiệu quả?",
+      "options": {
+        "A": "Thường xuyên yêu cầu ChatGPT giải thích mã",
+        "B": "Tự chỉnh sửa mã sau khi được ChatGPT gợi ý",
+        "C": "Copy toàn bộ mã mà không đọc và hiểu",
+        "D": "Hỏi nhiều lần để rõ hơn từng chức năng"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 122,
+      "question": "Giả sử ChatGPT đưa ra hai đoạn mã khác nhau giải cùng một bài toán. Cách tốt nhất để đánh giá đoạn mã nào tối ưu hơn là gì?",
+      "options": {
+        "A": "Đo độ dài của đoạn mã",
+        "B": "Chọn đoạn nào dễ nhớ hơn",
+        "C": "So sánh về hiệu suất, tính dễ hiểu, khả năng mở rộng và độ an toàn",
+        "D": "Chọn đoạn mã sử dụng nhiều thư viện nhất"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 123,
+      "question": "Một sinh viên muốn tạo công cụ nhập điểm sinh viên từ Excel và phân loại theo học lực. Cách sử dụng ChatGPT nào là kém hiệu quả nhất?",
+      "options": {
+        "A": "Mô tả chi tiết yêu cầu và định dạng file Excel",
+        "B": "Cung cấp mẫu dữ liệu và hỏi cách xử lý",
+        "C": "Chỉ nói 'giúp tôi làm phần mềm tính điểm' mà không mô tả gì thêm",
+        "D": "Yêu cầu tạo hàm phân loại học lực và giải thích cách dùng"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 124,
+      "question": "Sinh viên có thể đánh giá hiệu quả của ChatGPT khi hỗ trợ học lập trình dựa trên tiêu chí nào sau đây?",
+      "options": {
+        "A": "Tốc độ trả lời",
+        "B": "Độ dài của mã",
+        "C": "Mức độ giúp sinh viên hiểu và tự chỉnh sửa đoạn mã đó",
+        "D": "ChatGPT có dùng từ ngữ chuyên ngành hay không"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 125,
+      "question": "Cần làm gì để giảm thiên vị trong AI?",
+      "options": {
+        "A": "Sử dụng dữ liệu huấn luyện đa dạng và kiểm định kỹ thuật",
+        "B": "Tắt AI khi không dùng",
+        "C": "Thêm cảm xúc vào AI",
+        "D": "Giảm tốc độ AI"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 126,
+      "question": "Để kiểm soát AI hiệu quả, cần yếu tố nào sau đây?",
+      "options": {
+        "A": "Khung pháp lý và giám sát chặt chẽ",
+        "B": "Tăng tốc độ xử lý",
+        "C": "Cho phép AI tự điều chỉnh",
+        "D": "Giảm quyền truy cập"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 127,
+      "question": "Một hệ thống AI tài chính từ chối hồ sơ do sai dữ liệu. Ai chịu trách nhiệm?",
+      "options": {
+        "A": "Công ty và người phát triển AI",
+        "B": "Chính AI",
+        "C": "Người nộp hồ sơ",
+        "D": "Không ai cả"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 128,
+      "question": "AI chẩn đoán bệnh sai và bệnh nhân làm theo. Trách nhiệm thuộc về ai?",
+      "options": {
+        "A": "Bác sĩ và tổ chức triển khai AI",
+        "B": "Chính AI",
+        "C": "Người bệnh",
+        "D": "Không rõ"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 129,
+      "question": "Trong trường hợp AI và con người mâu thuẫn khi ra quyết định quan trọng (ví dụ: y tế, pháp lý), nên xử lý thế nào?",
+      "options": {
+        "A": "Con người vẫn là người chịu trách nhiệm cuối cùng",
+        "B": "AI nên được quyền tự quyết vì không cảm xúc",
+        "C": "AI có thể quyết định nếu dữ liệu đầy đủ",
+        "D": "Không cần con người tham gia nữa"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 130,
+      "question": "Công ty sử dụng AI đánh giá hiệu suất nhân viên mà không thông báo trước. Điều này ảnh hưởng gì đến nhân viên?",
+      "options": {
+        "A": "Quyền riêng tư của nhân viên",
+        "B": "Chi phí vận hành",
+        "C": "Lỗi kỹ thuật",
+        "D": "Tăng doanh thu"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 131,
+      "question": "AI tạo nội dung sáng tạo, ai là tác giả?",
+      "options": {
+        "A": "Người dùng có đóng góp sáng tạo",
+        "B": "AI là tác giả",
+        "C": "Không ai cả",
+        "D": "Chia sẻ bản quyền"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 132,
+      "question": "Trường hợp AI dùng để giám sát sinh viên thi. Điều gì cần xem xét?",
+      "options": {
+        "A": "Tính minh bạch và quyền riêng tư",
+        "B": "Tăng điểm kiểm tra",
+        "C": "Giảm chi phí giám thị",
+        "D": "Tự động hóa thi cử"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 133,
+      "question": "Sinh viên sử dụng AI hỗ trợ học tập. Việc nào là đúng?",
+      "options": {
+        "A": "Dùng AI hỗ trợ nhưng không sao chép nguyên văn",
+        "B": "Chép toàn bộ từ AI",
+        "C": "Giấu nguồn",
+        "D": "Không chỉnh sửa"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 134,
+      "question": "Nghề nào sau đây là tổ hợp giữa công nghệ và đạo đức?",
+      "options": {
+        "A": "Chuyên gia đạo đức AI",
+        "B": "Kỹ sư phần mềm",
+        "C": "Nhân viên nhân sự",
+        "D": "Nhà báo"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 135,
+      "question": "Nếu muốn ChatGPT thiết kế hệ thống quản lý bán hàng đơn giản, bạn nên yêu cầu thế nào?",
+      "options": {
+        "A": "Cho mình phần mềm bán hàng",
+        "B": "Thiết kế giúp mình hệ thống quản lý bán hàng với các chức năng: thêm, sửa, xóa, tìm kiếm",
+        "C": "Chỉ cần mình biết sơ qua thôi",
+        "D": "Mình không cần code, chỉ cần thiết kế file Word"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 136,
+      "question": "Hãy nêu cấu trúc câu lệnh chi tiết để yêu cầu ChatGPT tạo nội dung bài thuyết trình?",
+      "options": {
+        "A": "Yêu cầu, chủ đề, đối tượng, số lượng slide, nội dung chính, mục tiêu, cách trình bày",
+        "B": "Nhiệm vụ, chủ đề, đối tượng, số lượng slide, nội dung chính, mục tiêu, cách trình bày",
+        "C": "Đóng vai, chủ đề, đối tượng, số lượng slide, nội dung chính, mục tiêu, cách trình bày",
+        "D": "Đóng vai, nhiệm vụ, chủ đề, đối tượng, số lượng slide, nội dung chính, mục tiêu, cách trình bày"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 137,
+      "question": "Hãy nêu cấu trúc câu lệnh chi tiết để yêu cầu ChatGPT sáng tạo tên thương hiệu, slogan?",
+      "options": {
+        "A": "Đóng vai, yêu cầu",
+        "B": "Đóng vai, đối tượng",
+        "C": "Đóng vai, nhiệm vụ, yêu cầu",
+        "D": "Nhiệm vụ, yêu cầu"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 138,
+      "question": "Câu lệnh nào dùng để yêu cầu ChatGPT tạo một bài thuyết trình?",
+      "options": {
+        "A": "Hãy viết cho tôi một bài thuyết trình",
+        "B": "Bạn hãy đóng vai là một chuyên gia sáng tạo bài slide thuyết trình chuyên nghiệp",
+        "C": "Tạo một slide thuyết trình với nội dung không rõ ràng",
+        "D": "Chỉ cần tạo một bài thuyết trình"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 139,
+      "question": "Một trong những nguyên tắc cần nhớ khi sử dụng AI trong công việc văn phòng là gì?",
+      "options": {
+        "A": "AI có thể thay thế hoàn toàn tư duy cá nhân",
+        "B": "Luôn giữ bí mật thông tin nội bộ khi nhập vào AI",
+        "C": "Không cần quan tâm đến bảo mật dữ liệu",
+        "D": "Càng đặt câu hỏi chung chung, AI càng dễ hiểu"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 140,
+      "question": "Vì sao cần kiểm tra lại văn bản do ChatGPT tạo ra?",
+      "options": {
+        "A": "Để thêm phần hoa mỹ",
+        "B": "Vì ChatGPT có thể sai thông tin hoặc chưa phù hợp ngữ cảnh",
+        "C": "Vì văn bản AI luôn quá ngắn",
+        "D": "Vì pháp luật cấm dùng AI"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 141,
+      "question": "Mục tiêu chính của việc tóm tắt văn bản bằng ChatGPT là gì?",
+      "options": {
+        "A": "Viết lại văn bản dài hơn",
+        "B": "Xóa bớt các ý không liên quan",
+        "C": "Rút gọn nội dung nhưng vẫn giữ ý chính",
+        "D": "Thay đổi hoàn toàn nội dung gốc"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 142,
+      "question": "Lưu ý khi sử dụng ChatGPT để tóm tắt tài liệu hành chính là gì?",
+      "options": {
+        "A": "Giữ nguyên cấu trúc và ngôn ngữ trang trọng",
+        "B": "Viết lại bằng ngôn ngữ đời thường",
+        "C": "Tự ý thêm nội dung mới",
+        "D": "Lược bỏ phần quyết định trong biên bản"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 143,
+      "question": "Sau khi nhận được bản tóm tắt từ ChatGPT, bạn cần làm gì?",
+      "options": {
+        "A": "In ra và nộp luôn",
+        "B": "Đọc lại, chỉnh sửa theo ngữ cảnh thực tế",
+        "C": "Gửi lại cho ChatGPT để xin xác nhận",
+        "D": "Dùng bản gốc thay vì bản tóm tắt"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 144,
+      "question": "Ưu điểm của việc dùng AI để lập kế hoạch là gì?",
+      "options": {
+        "A": "Không cần kiểm tra lại",
+        "B": "Có thể dùng thay thế hoàn toàn người viết",
+        "C": "Có gợi ý nhanh, dễ chỉnh sửa theo thực tế",
+        "D": "Đảm bảo tuyệt đối không sai sót"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 145,
+      "question": "Khi muốn tóm tắt nội dung từ video họp (.mp4, .mov...), bước đầu tiên bạn nên làm gì?",
+      "options": {
+        "A": "Chuyển video thành slide trình bày",
+        "B": "Gửi video trực tiếp cho ChatGPT",
+        "C": "Tách nhạc nền ra khỏi video",
+        "D": "Dùng AIStudio hoặc công cụ tương tự để chuyển video thành văn bản"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 146,
+      "question": "Sau khi chuyển video họp thành văn bản bằng AIStudio, bước tiếp theo là gì?",
+      "options": {
+        "A": "Chuyển sang PDF và lưu trữ",
+        "B": "Dán nội dung vào ChatGPT để yêu cầu tóm tắt theo các mục cụ thể",
+        "C": "Gửi file lên TikTok để chia sẻ",
+        "D": "Sửa chính tả toàn bộ văn bản thủ công"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 147,
+      "question": "AI có thể giúp sinh viên tóm tắt sách giáo khoa bằng cách nào?",
+      "options": {
+        "A": "Phân tích số trang in",
+        "B": "Tự động chọn chương có hình minh họa",
+        "C": "Xác định các ý chính, từ khóa và nội dung quan trọng",
+        "D": "Cắt bỏ toàn bộ phần ví dụ minh họa"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 148,
+      "question": "Một nguy cơ tiềm ẩn khi sử dụng AI để tóm tắt tài liệu là gì?",
+      "options": {
+        "A": "Văn bản trở nên quá dài",
+        "B": "Không thể in ra được",
+        "C": "Máy tính bị nhiễm virus",
+        "D": "Bỏ sót những chi tiết quan trọng nếu không kiểm duyệt"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 149,
+      "question": "Câu nào sai khi nói về việc ứng dụng AI trong tóm tắt văn bản?",
+      "options": {
+        "A": "AI giúp học sinh hiểu sâu nội dung hơn mà không cần đọc bản gốc",
+        "B": "AI có thể tóm tắt văn bản dài thành bản ngắn gọn, dễ hiểu",
+        "C": "AI cần được huấn luyện bằng dữ liệu để thực hiện tóm tắt tốt",
+        "D": "Kết quả tóm tắt cần được người dùng kiểm tra lại để đảm bảo chính xác"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 150,
+      "question": "AI có thể hỗ trợ người học tìm hiểu sự kiện lịch sử bằng cách nào?",
+      "options": {
+        "A": "Viết lại toàn bộ sách giáo khoa",
+        "B": "Tạo ra lịch sử mới",
+        "C": "Xoá bỏ các sự kiện không cần thiết",
+        "D": "Trình bày sự kiện dưới dạng sơ đồ, timeline hoặc tóm tắt ngắn"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 151,
+      "question": "Hạn chế của AI khi trả lời câu hỏi về sự kiện là gì?",
+      "options": {
+        "A": "Luôn cập nhật quá nhanh",
+        "B": "Có thể thiếu dữ liệu mới nếu không truy cập internet hoặc nguồn tin cập nhật",
+        "C": "Trả lời bằng hình ảnh thay vì văn bản",
+        "D": "Không thể hỗ trợ các sự kiện lịch sử"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 152,
+      "question": "Khi hỏi AI về một sự kiện xảy ra gần đây (ví dụ: tháng trước), người dùng nên làm gì?",
+      "options": {
+        "A": "Tắt Wi-Fi để AI xử lý nhanh hơn",
+        "B": "Chọn chế độ chơi game",
+        "C": "Sử dụng AI có khả năng truy cập web thời gian thực hoặc kiểm tra nguồn thông tin",
+        "D": "Gửi yêu cầu in kết quả"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 153,
+      "question": "Một rủi ro tiềm ẩn khi phụ thuộc hoàn toàn vào AI trong học ngoại ngữ là gì?",
+      "options": {
+        "A": "Không cần học nữa",
+        "B": "Máy tính hư ngôn ngữ",
+        "C": "AI làm thay cả phần thi cuối kỳ",
+        "D": "Dễ bị nói sai ngữ cảnh nếu không hiểu cách sử dụng từ"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 154,
+      "question": "Để dùng AI hiệu quả trong học ngoại ngữ, người học nên làm gì?",
+      "options": {
+        "A": "Chỉ dùng để dịch toàn bộ văn bản mà không cần hiểu",
+        "B": "Không cần ghi chép gì",
+        "C": "Học 1 ngôn ngữ và hỏi AI về ngôn ngữ khác",
+        "D": "Dùng AI để luyện tập và kết hợp với phản hồi của giáo viên"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 155,
+      "question": "Khi sử dụng AI để hiểu nghĩa một từ mới, người học nên làm gì?",
+      "options": {
+        "A": "Đưa từ vào câu cụ thể để AI giải thích theo ngữ cảnh",
+        "B": "Chỉ hỏi 'Từ này nghĩa là gì?'",
+        "C": "Hỏi AI bằng tiếng mẹ đẻ",
+        "D": "Bắt AI đưa đáp án trắc nghiệm"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 156,
+      "question": "Một hạn chế khi dùng AI để học từ vựng là gì?",
+      "options": {
+        "A": "AI luôn đúng tuyệt đối",
+        "B": "AI dùng ngôn ngữ địa phương",
+        "C": "AI có thể đưa ra nghĩa không phù hợp nếu ngữ cảnh mơ hồ hoặc không rõ ràng",
+        "D": "AI chỉ dịch từng chữ cái"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 157,
+      "question": "Khi học từ mới với AI, điều nào sau đây là không nên làm?",
+      "options": {
+        "A": "Xin ví dụ câu dùng từ đó trong văn cảnh cụ thể",
+        "B": "Ghi lại từ mới và luyện phát âm",
+        "C": "Hỏi nghĩa và cách dùng của từ theo từng ngữ cảnh",
+        "D": "Học từ bằng cách chỉ tra nghĩa tiếng mẹ đẻ rồi bỏ qua"
+      },
+      "answer": "D"
+    },
+    {
+      "id": 158,
+      "question": "Điều gì quan trọng nhất khi yêu cầu AI giải thích một khái niệm khó?",
+      "options": {
+        "A": "Gõ câu hỏi càng dài càng tốt",
+        "B": "Yêu cầu AI nói bằng tiếng nước ngoài",
+        "C": "Cung cấp bối cảnh cụ thể và yêu cầu giải thích đơn giản, dễ hiểu",
+        "D": "Bắt AI làm bài kiểm tra"
+      },
+      "answer": "C"
+    },
+    {
+      "id": 159,
+      "question": "Một lợi ích nổi bật của việc dùng AI để giải thích khái niệm khó là gì?",
+      "options": {
+        "A": "Giúp người học tiếp cận kiến thức theo nhiều cách trực quan, sinh động",
+        "B": "Tránh việc học nhóm",
+        "C": "Làm người học khỏi cần đọc sách",
+        "D": "Gây ảo tưởng là đã hiểu sâu"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 160,
+      "question": "Bạn có một dataset lớn nhưng chứa nhiều nhãn sai (label noise). Phương án nào dưới đây là chiến lược hiệu quả để giảm ảnh hưởng của nhãn sai?",
+      "options": {
+        "A": "Sử dụng robust loss functions, lọc dữ liệu có nhãn khả nghi, kết hợp human-in-the-loop để sửa nhãn",
+        "B": "Bỏ toàn bộ dataset lớn và thu dataset nhỏ hơn",
+        "C": "Luôn huấn luyện với learning rate cực lớn",
+        "D": "Không làm gì cả"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 161,
+      "question": "So sánh trade-off giữa tăng kích thước đầu vào (higher resolution) và tốc độ huấn luyện trong bài toán nhận diện khuôn mặt. Đâu là nhận định chính xác?",
+      "options": {
+        "A": "Higher resolution luôn tốt hơn và không có nhược điểm",
+        "B": "Higher resolution cho nhiều chi tiết hơn nhưng tăng chi phí tính toán và có thể dẫn tới overfitting nếu không đủ dữ liệu",
+        "C": "Lower resolution luôn tốt hơn",
+        "D": "Resolution không ảnh hưởng tới độ chính xác"
+      },
+      "answer": "B"
+    },
+    {
+      "id": 162,
+      "question": "Khi làm face alignment, tại sao việc cân bằng (alignment) mắt và miệng lại giúp tăng độ chính xác của mô hình?",
+      "options": {
+        "A": "Vì giúp chuẩn hóa góc và tỷ lệ khuôn mặt, giảm sự biến đổi không cần thiết và làm cho đặc trưng dễ học hơn",
+        "B": "Vì làm thay đổi nhãn",
+        "C": "Vì tăng nhiễu",
+        "D": "Không có lý do kỹ thuật"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 163,
+      "question": "Bạn được giao nhiệm vụ xây dựng hệ thống gợi ý (recommendation) cho nền tảng video có hàng triệu người dùng. Vấn đề Big Data đặt ra và giải pháp khả dĩ là gì?",
+      "options": {
+        "A": "Vấn đề: quy mô và tốc độ xử lý; Giải pháp: hệ thống lưu trữ phân tán, batch + real-time processing, feature store, sampling và học phân tán",
+        "B": "Vấn đề: chỉ cần dùng spreadsheet; Giải pháp: không cần thay đổi",
+        "C": "Vấn đề: thiếu hình ảnh; Giải pháp: thu thập thêm ảnh",
+        "D": "Vấn đề: tốc độ internet; Giải pháp: tăng băng thông"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 164,
+      "question": "Trong trường hợp dữ liệu bị phân phối không cân bằng (class imbalance), chiến lược giảm thiểu gồm:",
+      "options": {
+        "A": "Oversampling lớp thiểu số, undersampling lớp đa số, dùng loss điều chỉnh (class-weighted), tạo dữ liệu tổng hợp (SMOTE)",
+        "B": "Luôn xóa lớp thiểu số",
+        "C": "Bỏ nhãn của lớp đa số",
+        "D": "Không có cách nào"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 165,
+      "question": "Giả sử bạn có dataset lớn nhưng thiếu tính đa dạng chủng tộc/góc độ; hệ quả cho mô hình nhận diện khuôn mặt là gì?",
+      "options": {
+        "A": "Mô hình có thể hoạt động kém với nhóm thiếu đại diện — gây bias và fairness issue",
+        "B": "Mô hình sẽ tốt hơn cho mọi nhóm",
+        "C": "Không ảnh hưởng",
+        "D": "Chỉ ảnh hưởng tới kích thước file"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 166,
+      "question": "Khi làm tiền xử lý cho ảnh dùng cho học máy, việc sử dụng augmentation (ví dụ rotate, flip, color jitter) có tác dụng gì?",
+      "options": {
+        "A": "Tăng tính đa dạng dữ liệu, giảm overfitting và cải thiện tổng quát hóa",
+        "B": "Luôn làm giảm accuracy",
+        "C": "Chỉ áp dụng cho text",
+        "D": "Làm mất nhãn"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 167,
+      "question": "So sánh supervised learning và unsupervised learning về nhu cầu nhãn dữ liệu.",
+      "options": {
+        "A": "Supervised cần nhãn cho huấn luyện; unsupervised không cần nhãn, dùng để khám phá cấu trúc dữ liệu",
+        "B": "Cả hai đều không cần nhãn",
+        "C": "Unsupervised cần nhãn nhiều hơn",
+        "D": "Supervised không dùng dữ liệu"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 168,
+      "question": "Khi dataset có 'drift' (phân phối thay đổi theo thời gian), cách xử lý hiệu quả là:",
+      "options": {
+        "A": "Giám sát hiệu năng, cập nhật mô hình định kỳ, thu thập dữ liệu mới và retrain hoặc dùng online learning",
+        "B": "Không thay đổi gì",
+        "C": "Xóa toàn bộ dữ liệu cũ",
+        "D": "Luôn dùng cùng mô hình mà không cần giám sát"
+      },
+      "answer": "A"
+    },
+    {
+      "id": 169,
+      "question": "Trong pipeline xử lý Big Data, 'feature store' có vai trò gì?",
+      "options": {
+        "A": "Lưu trữ và chia sẻ các feature đã xử lý cho huấn luyện và production, đảm bảo consistency",
+        "B": "Chỉ lưu raw data",
+        "C": "Thay thế model",
+        "D": "Đóng vai trò như dataset test"
+      },
+      "answer": "A"
+    }
+  ]
